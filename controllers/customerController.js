@@ -1,3 +1,4 @@
+
 const Customer = require("../models/customerModel.js")
 
 const getCustomers = async (req, res) => {
