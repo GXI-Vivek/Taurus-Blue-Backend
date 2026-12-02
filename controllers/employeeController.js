@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 const Employee = require("../models/Employee");
 
 const createEmployee = async (req, res) => {
@@ -142,3 +143,6 @@ module.exports = {
     updateEmployee,
     deleteEmployee
 };
+=======
+//Controller for employee
+>>>>>>> e431e8c1bf6bd1a7821d4b5cb0cb795bc946677f
