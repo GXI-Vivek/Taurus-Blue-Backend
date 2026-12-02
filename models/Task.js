@@ -20,7 +20,6 @@ const taskSchema = new mongoose.Schema({
         type: mongoose.Schema.Types.ObjectId,
         ref: "QRCode"
     }
-
 }, { timestamps: true });
 
 module.exports = mongoose.model("Task", taskSchema);
