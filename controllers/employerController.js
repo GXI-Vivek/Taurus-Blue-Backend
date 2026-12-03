@@ -1,9 +1,8 @@
-<<<<<<< HEAD
-const Employer = require("../models/Employer");
+const Employer = require("./../models/Employer");
 
 const createEmployer = async (req, res) => {
     try {
-        const { name, designation, assignedTask, assignedTo } = req.body;
+        const { name, designation, assignedTask, assignedTo } = req.body || {};
 
         if (!name) {
             return res.status(400).json({
@@ -83,7 +82,7 @@ const updateEmployer = async (req, res) => {
         const { id } = req.params;
         const updatedEmployer = await Employer.findByIdAndUpdate(
             id,
-            req.body,
+            req.body || {},
             {
                 new: true,
                 runValidators: true
@@ -141,6 +140,3 @@ module.exports = {
     updateEmployer,
     deleteEmployer
 };
-=======
-//Controller for employer
->>>>>>> e431e8c1bf6bd1a7821d4b5cb0cb795bc946677f
